@@ -1,4 +1,4 @@
-# Windows Endpoint Security Monitoring Using Wazuh
+# SSH Brute-Force Attack Detection & Investigation
 
 ## About the Project
 
